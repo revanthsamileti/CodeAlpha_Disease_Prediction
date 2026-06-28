@@ -10,26 +10,64 @@ st.set_page_config(page_title="Disease Prediction Dashboard", page_icon="🏥", 
 
 st.markdown("""
 <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Courier+Prime&display=swap');
+    
+    .stApp {
+        background-color: #f4ecd8;
+        background-image: url("https://www.transparenttextures.com/patterns/old-wall.png");
+        color: #3e3222;
+        font-family: 'Courier Prime', monospace;
+    }
     .main-header {
+        font-family: 'Playfair Display', serif;
+        color: #4a3c31;
         font-size: 3.5rem;
         font-weight: 800;
-        background: -webkit-linear-gradient(45deg, #FF4B2B, #FF416C);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
         text-align: center;
-        margin-bottom: 0px;
+        margin-bottom: 10px;
+        text-shadow: 1px 1px 2px #d3c5b3;
+        border-bottom: 2px solid #8b7355;
+        padding-bottom: 15px;
     }
     .sub-header {
         font-size: 1.2rem;
         text-align: center;
-        color: #888888;
+        color: #5c4e40;
         margin-bottom: 40px;
+        font-style: italic;
     }
     .stButton>button {
         width: 100%;
-        border-radius: 8px;
+        border-radius: 0px;
         height: 3em;
         font-weight: bold;
+        background-color: #c4a482;
+        color: #3e3222 !important;
+        border: 2px solid #8b7355;
+        box-shadow: 4px 4px 0px #8b7355;
+        transition: all 0.1s;
+    }
+    .stButton>button:hover {
+        transform: translate(2px, 2px);
+        box-shadow: 2px 2px 0px #8b7355;
+        background-color: #c4a482;
+        color: #3e3222 !important;
+        border: 2px solid #8b7355;
+    }
+    /* Streamlit Sidebar */
+    section[data-testid="stSidebar"] {
+        background-color: #faeedd !important;
+        border-right: 2px solid #8b7355;
+    }
+    /* Metric boxes */
+    [data-testid="stMetric"] {
+        background-color: #fdfaf4;
+        border: 2px solid #8b7355;
+        padding: 15px;
+        box-shadow: 4px 4px 0px rgba(139, 115, 85, 0.4);
+    }
+    p, label {
+        color: #3e3222 !important;
     }
 </style>
 <h1 class="main-header">🏥 Disease Prediction Dashboard</h1>

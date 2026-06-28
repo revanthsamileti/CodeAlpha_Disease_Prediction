@@ -1,6 +1,18 @@
-# Task 4: Disease Prediction from Medical Data
+---
+title: CodeAlpha Disease Prediction
+emoji: 🩺
+colorFrom: green
+colorTo: blue
+sdk: streamlit
+app_file: app.py
+pinned: false
+---
 
-This folder contains the solution for the Disease Prediction from Medical Data task.
+# Task 4: Disease Prediction
+
+🎉 **Live Interactive Demo:** [CodeAlpha Disease Prediction App on Hugging Face](https://huggingface.co/spaces/rexrevanth/CodeAlpha-Disease-Prediction)
+
+This folder contains the solution for the Disease Prediction task.from Medical Data task.
 
 ## Objective
 Predict the possibility of diseases based on patient data (Breast Cancer).
