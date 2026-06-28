@@ -8,8 +8,33 @@ import plotly.graph_objects as go
 # Set page config
 st.set_page_config(page_title="Disease Prediction Dashboard", page_icon="🏥", layout="wide")
 
-st.title("🏥 Disease Prediction Dashboard")
-st.markdown("Predict the probability of a tumor being **Malignant** (Breast Cancer) based on cell nucleus characteristics using an advanced Voting Classifier Ensemble.")
+st.markdown("""
+<style>
+    .main-header {
+        font-size: 3.5rem;
+        font-weight: 800;
+        background: -webkit-linear-gradient(45deg, #FF4B2B, #FF416C);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        text-align: center;
+        margin-bottom: 0px;
+    }
+    .sub-header {
+        font-size: 1.2rem;
+        text-align: center;
+        color: #888888;
+        margin-bottom: 40px;
+    }
+    .stButton>button {
+        width: 100%;
+        border-radius: 8px;
+        height: 3em;
+        font-weight: bold;
+    }
+</style>
+<h1 class="main-header">🏥 Disease Prediction Dashboard</h1>
+<p class="sub-header">Predict tumor malignancy in real-time using an advanced Voting Classifier Ensemble.</p>
+""", unsafe_allow_html=True)
 
 # Load model
 @st.cache_resource
